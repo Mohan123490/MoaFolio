@@ -1,0 +1,259 @@
+#contact{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+          
+   
+   
+   justify-items: center;
+    align-items: center;
+    gap: 5%;
+
+    padding-bottom: 10%;
+    
+    
+  
+
+} 
+.logos{
+    height: 30px;
+    margin: 10px;
+    display: inline-block;
+}
+.crd{
+    text-align: center;
+    align-items: center;
+    width: 400px; 
+    height: 50px; 
+    display: flex;
+    background-color: white;
+    box-shadow: 10px 10px 5px 5px rgb(120, 119, 119);
+    border-radius: 10px;
+    border: 2px black solid;
+    word-spacing: 3px;
+    order: 1;
+}
+.btn2{
+
+    background-color: white;
+    height: 40px;
+    width: 130px;
+    border: 2px solid black;
+    border-radius: 5px;
+    margin-left: 67%;
+    color:black;
+    padding: 10px;
+    
+    font-size: medium;
+    display: flex;
+
+}
+.btn2:hover{
+    background-color: bisque;
+}
+label{
+    display: inline-block;
+}
+
+
+#fname,#sname{
+    padding: 10px;
+
+    width: 200px;
+    height: 20px;
+    margin-right: 10px;
+    border-radius: 5px;
+    background-color: rgb(255, 255, 255);
+    font-size: medium;
+    border: 2px black solid;
+
+
+}
+#email{
+    padding: 10px;
+   width:  435px;
+    height: 20px;
+    margin-right: 10px;
+    border: 2px black solid;
+    border-radius: 5px;
+    background-color: rgb(255, 255, 255);
+    font-size: medium;
+}
+#message{
+    padding: 10px;
+   width:  435px;
+     
+       border: 2px black solid;
+
+margin-right: 10px;
+    height: 60px;
+    border-radius: 5px;
+    background-color: rgb(255, 255, 255);
+    font-size: medium;
+}
+.sendimg{
+    margin: 2px;
+
+    height: 15px;
+   
+   
+}
+h2{
+    display: inline-block;
+}
+.card2{
+
+    width: 100%;
+    max-width: 500px;
+    min-height: 450px;
+
+   
+   
+    
+    background-color: white;
+
+
+    
+  
+    
+
+    box-shadow: 10px 10px 5px 5px rgb(120, 119, 119);
+    border-radius: 10px;
+    padding: 52px;
+    border: 2px black solid;
+    
+    word-spacing: 3px;
+}
+
+
+@media (max-width: 1000px) {
+
+    #contact {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 80px 30px 15%;
+        box-sizing: border-box;
+    }
+
+    .card2 {
+        width: 90%;
+        max-width: 500px;
+        padding: 40px;
+        box-sizing: border-box;
+    }
+
+    .crd {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    #fname,
+    #sname {
+        width: calc(50% - 10px);
+        box-sizing: border-box;
+    }
+
+    #email,
+    #message {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .btn2 {
+        margin-left: auto;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    #contact {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 70px 15px 20%;
+        box-sizing: border-box;
+    }
+
+    .card2 {
+        width: 100%;
+        max-width: 450px;
+        min-height: auto;
+        padding: 25px 15px;
+        box-sizing: border-box;
+    }
+
+    .crd {
+        width: 100%;
+        height: auto;
+        min-height: 50px;
+        box-sizing: border-box;
+        justify-content: center;
+    }
+
+    .logos {
+        height: 25px;
+        margin: 7px;
+    }
+
+    #fname,
+    #sname {
+        width: 100%;
+        height: 40px;
+        margin: 5px 0;
+        box-sizing: border-box;
+    }
+
+    #email {
+        width: 100%;
+        height: 40px;
+        margin: 5px 0;
+        box-sizing: border-box;
+    }
+
+    #message {
+        width: 100%;
+        height: 100px;
+        margin: 5px 0;
+        box-sizing: border-box;
+    }
+
+    .btn2 {
+        width: 130px;
+        margin-left: auto;
+        margin-top: 10px;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+
+@media (max-width: 400px) {
+
+    #contact {
+        padding: 65px 10px 20%;
+    }
+
+    .card2 {
+        padding: 20px 10px;
+    }
+
+    .crd {
+        font-size: 13px;
+    }
+
+    .logos {
+        height: 22px;
+        margin: 5px;
+    }
+
+    #fname,
+    #sname,
+    #email,
+    #message {
+        font-size: 14px;
+    }
+
+    .btn2 {
+        width: 120px;
+        font-size: 13px;
+    }
+}

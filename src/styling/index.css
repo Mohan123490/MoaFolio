@@ -1,0 +1,75 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-image: url("https://static.vecteezy.com/system/resources/thumbnails/065/651/997/small/aesthetic-minimal-white-grid-pattern-white-background-wallpaper-vector.jpg");
+    font-family: "Inter", sans-serif;
+}
+section {
+   
+    padding-top: 70px;
+}
+
+.name {
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+    letter-spacing: -1px;
+    line-height: 1.05;
+    font-size: clamp(2.1rem, 4vw, 3.75rem);
+}
+
+h1 {
+    font-weight: 800;
+}
+
+h2 {
+    font-weight: 600;
+}
+
+h3 {
+    font-weight: 500;
+}
+
+p {
+    font-size: medium;
+    font-weight: 300;
+}
+
+
+
+.navbg {
+    position: fixed;
+    
+    width: 100%;
+    height: 50px;
+    background-color: black;
+    z-index: 1000;
+
+    display: flex;
+    align-items: center;
+}
+
+.nav {
+    margin-left: auto;
+    margin-right: 100px;
+}
+
+.nav a {
+    display: inline-block;
+    margin-left: 30px;
+    font-size: medium;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.nav a.active {
+    color: black;
+    background-color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+}
+
+
